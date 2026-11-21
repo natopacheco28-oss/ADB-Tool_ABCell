@@ -1,0 +1,4 @@
+Coloca aqui TODO el contenido de scrcpy-win64-vX.zip (scrcpy.exe, scrcpy-server,
+adb.exe, AdbWinApi.dll, AdbWinUsbApi.dll, SDL2.dll, avcodec*.dll, etc.).
+Para fastboot, copia tambien fastboot.exe (y los .dll que lo acompanan) de platform-tools.
+Puedes borrar este archivo despues.
